@@ -4,7 +4,7 @@
 ## 🎯 Project Purpose 
 The main objective was to **predict annual customer spending** based on features such as session length, app usage, website usage, and membership length. This helps businesses make **data-driven decisions** on where to focus improvements (e.g., app vs website).
 
-This project applies **Linear Regression** to analyze customer behavior data from an e-commerce company.  
+In this project, we will be using a **Linear Regression** to analyze the E-commerce data to derive insights for growth purposes and uncover other major findings.  
 
 ## Getting the data
 
