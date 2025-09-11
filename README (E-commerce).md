@@ -1,14 +1,22 @@
 # Linear Regression Project: E-commerce Client Spending
 
+
+## 🎯 Project Purpose 
+The main objective was to **predict annual customer spending** based on features such as session length, app usage, website usage, and membership length. This helps businesses make **data-driven decisions** on where to focus improvements (e.g., app vs website).
+
 This project applies **Linear Regression** to analyze customer behavior data from an e-commerce company.  
-The main objective was to **predict annual customer spending** based on features such as session length, app usage, website usage, and membership length.  
+
+## Getting the data
+
+In this project, we work with ['E-Commerce.csv'](https://www.kaggle.com/datasets/iyadavvaibhav/ecommerce-customer-device-usage) dataset. The data includes information about customers of an e-commerce website, including the following:
+- Avg. Session Length: Average session of in-store style advice sessions.
+- Time on App: Average time spent on App in minutes
+- Time on Website: Average time spent on Website in minutes
+- Length of Membership: How many years the customer has been a member. Note that all the personal information is not real.
+
 
 ---
 
-## 🎯 Project Purpose
-
-The purpose of this project is to explore customer behavior patterns and build a regression model to identify which factors most strongly influence **Yearly Amount Spent**.  
-This helps businesses make **data-driven decisions** on where to focus improvements (e.g., app vs website).
 
 ---
 
